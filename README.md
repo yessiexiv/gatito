@@ -2,7 +2,7 @@
 
 A calm, hand-drawn health journal for your cat. Log meals, water, litter box visits, vomiting, and behavior, then see the day at a glance and how things change over time.
 
-**Use it here:** https://yessiexiv.github.io/gatito/
+**Use it here:** [we're working on our new website]
 
 ![Gatito Cat Health Book](screenshot.png)
 
@@ -53,7 +53,5 @@ Importing **replaces** the current log, so export first if you want to keep what
 ## About
 
 Human-creative tool built with AI-generated art and code. Style inspired from Japanese art journals.
-
-The whole app is a single file, `index.html`, with the illustrations embedded in it. To update the live site, upload a new `index.html` to this repository.
 
 © 2026 Gatito. All rights reserved.
